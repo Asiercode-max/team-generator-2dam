@@ -97,27 +97,27 @@ public class Main {
 
 
 
-        public static void verEstadisticas() {
-            System.out.println("-------------------------------------");
-            System.out.println("       ESTADISTICAS DEL EQUIPO");
-            System.out.println("-------------------------------------");
-            if (miembros!=null||miembros.length > 0) {
-                System.out.println("No hay datos de miembros registrados");
-                return;
-            }
-            System.out.println("Total miembros: "+ miembros.length);
-            int recuento = 0;
-            for (int i = 0; i < miembros.length; i++) {
-                if(miembros[i].startsWith("A")){
-                    recuento++;
-                }
-            }
-            if(recuento>0){
-                System.out.println("Total miembros con letra A: "+ recuento);
+
+    }
+    public static void verEstadisticas() {
+        System.out.println("-------------------------------------");
+        System.out.println("       ESTADISTICAS DEL EQUIPO");
+        System.out.println("-------------------------------------");
+        if (miembros!=null||miembros.length > 0) {
+            System.out.println("No hay datos de miembros registrados");
+            return;
+        }
+        System.out.println("Total miembros: "+ miembros.length);
+        int recuento = 0;
+        for (int i = 0; i < miembros.length; i++) {
+            if(miembros[i].startsWith("A")){
+                recuento++;
             }
         }
-}
-
+        if(recuento>0){
+            System.out.println("Total miembros con letra A: "+ recuento);
+        }
+    }
     public static int leerOpcion(Scanner teclado) {
         while (true) {
             String entrada = teclado.nextLine();
