@@ -21,6 +21,7 @@ public class Main {
             System.out.println("1. Ver miembros");
             System.out.println("2. Ver tecnologías");
             System.out.println("3. Ver información del proyecto");
+            System.out.println("4. Ver asignaturas");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
 
@@ -38,6 +39,10 @@ public class Main {
 
                     case 3:
                         verInformacion();
+                        break;
+
+                    case 4:
+                        verAsignaturas();
                         break;
 
                     case 0:
@@ -91,4 +96,25 @@ public class Main {
         System.out.println("Cesar: Java, Kotlin, Python, C#, SQL");
         System.out.println("Iker: Java, Kotlin, Python, C#, SQL");
 }
+
+    public static void verAsignaturas() {
+
+        System.out.println("-------------------------------------");
+        System.out.println("       ASIGNATURAS DE 2º DAM");
+        System.out.println("-------------------------------------");
+        String[] asignaturas = {
+            "Acceso a Datos",
+            "Desarrollo de Interfaces",
+            "Programación Multimedia y Dispositivos Móviles",
+            "Programación de Servicios y Procesos",
+            "Sistemas de Gestión Empresarial",
+            "Proyecto Intermodular"
+        };
+
+        for (int i = 0; i < asignaturas.length; i++) {
+            System.out.println(asignaturas[i]);
+        }
+
+    }    
+
 }
