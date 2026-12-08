@@ -22,6 +22,7 @@ public class Main {
             System.out.println("2. Ver tecnologías");
             System.out.println("3. Ver información del proyecto");
             System.out.println("4. Ver asignaturas");
+            System.out.println("5. Ver estadisticas");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
 
@@ -103,7 +104,7 @@ public class Main {
         System.out.println("-------------------------------------");
         System.out.println("       ESTADISTICAS DEL EQUIPO");
         System.out.println("-------------------------------------");
-        if (miembros!=null||miembros.length > 0) {
+        if (miembros.length <= 0) {
             System.out.println("No hay datos de miembros registrados");
             return;
         }
