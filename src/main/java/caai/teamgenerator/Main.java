@@ -58,8 +58,8 @@ public class Main {
                 teclado.nextLine();
             }
             System.out.println();
+            teclado.close();
         }
-        teclado.close();
     }
 
 
@@ -99,6 +99,16 @@ public class Main {
         System.out.println("Iker: Java, Kotlin, Python, C#, SQL");
 }
 
+    public static int leerOpcion(Scanner teclado) {
+        while (true) {
+            String entrada = teclado.nextLine();
+            try {
+                return Integer.parseInt(entrada.trim());
+            } catch (NumberFormatException e) {
+                System.out.println("Entrada no válida. Introduce un número: ");
+            }
+        }
+    }
     public static void verAsignaturas() {
 
         System.out.println("-------------------------------------");
