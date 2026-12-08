@@ -24,37 +24,30 @@ public class Main {
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
 
-            try {
-                opcion = teclado.nextInt();
-                teclado.nextLine();
-                switch (opcion) {
-                    case 1:
-                        listarMiembros();
-                        break;
+            opcion = leerOpcion(teclado);
+            switch (opcion) {
+                case 1:
+                    listarMiembros();
+                    break;
 
-                    case 2:
-                        verTecnologias();
-                        break;
+                case 2:
+                    verTecnologias();
+                    break;
 
-                    case 3:
-                        verInformacion();
-                        break;
+                case 3:
+                    verInformacion();
+                    break;
 
-                    case 0:
-                        break;
+                case 0:
+                    break;
 
-                    default:
-                        System.out.println("Opcion no valida. Elige entre 0 y 3.");
-                        break;
-                }
-
-            } catch (Exception e) {
-                System.out.println("Elige opcion valida");
-                teclado.nextLine();
+                default:
+                    System.out.println("Opcion no valida. Elige entre 0 y 3.");
+                    break;
             }
             System.out.println();
+            teclado.close();
         }
-        teclado.close();
     }
 
 
@@ -91,4 +84,15 @@ public class Main {
         System.out.println("Cesar: Java, Kotlin, Python, C#, SQL");
         System.out.println("Iker: Java, Kotlin, Python, C#, SQL");
 }
+
+    public static int leerOpcion(Scanner teclado) {
+        while (true) {
+            String entrada = teclado.nextLine();
+            try {
+                return Integer.parseInt(entrada.trim());
+            } catch (NumberFormatException e) {
+                System.out.println("Entrada no válida. Introduce un número: ");
+            }
+        }
+    }
 }
