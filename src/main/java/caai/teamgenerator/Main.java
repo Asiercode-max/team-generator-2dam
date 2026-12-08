@@ -52,7 +52,7 @@ public class Main {
                     break;
 
                 default:
-                    System.out.println("Opcion no valida. Elige entre 0 y 3.");
+                    System.out.println("Opcion no valida. Elige entre 0 y 5.");
                     break;
             }
         }
