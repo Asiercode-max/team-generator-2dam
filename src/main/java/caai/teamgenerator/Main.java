@@ -24,7 +24,7 @@ public class Main {
             System.out.println("4. Ver asignaturas");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
-
+    
             opcion = leerOpcion(teclado);
             switch (opcion) {
                 case 1:
@@ -39,13 +39,20 @@ public class Main {
                     verInformacion();
                     break;
 
+                case 4:
+                    verAsignaturas();
+                    break;
+
+                case 5:
+                    verEstadisticas();
+                    break;
+                
                 case 0:
                     break;
 
                 default:
                     System.out.println("Opcion no valida. Elige entre 0 y 3.");
                     break;
-
             }
             System.out.println();
             teclado.close();
@@ -87,6 +94,28 @@ public class Main {
         System.out.println("Aaron: Java, Kotlin, Python, C#, SQL");
         System.out.println("Cesar: Java, Kotlin, Python, C#, SQL");
         System.out.println("Iker: Java, Kotlin, Python, C#, SQL");
+
+
+
+        public static void verEstadisticas() {
+            System.out.println("-------------------------------------");
+            System.out.println("       ESTADISTICAS DEL EQUIPO");
+            System.out.println("-------------------------------------");
+            if (miembros!=null||miembros.length > 0) {
+                System.out.println("No hay datos de miembros registrados");
+                return;
+            }
+            System.out.println("Total miembros: "+ miembros.length);
+            int recuento = 0;
+            for (int i = 0; i < miembros.length; i++) {
+                if(miembros[i].startsWith("A")){
+                    recuento++;
+                }
+            }
+            if(recuento>0){
+                System.out.println("Total miembros con letra A: "+ recuento);
+            }
+        }
 }
 
     public static int leerOpcion(Scanner teclado) {
