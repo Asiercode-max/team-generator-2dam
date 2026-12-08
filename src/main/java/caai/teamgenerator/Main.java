@@ -17,46 +17,46 @@ public class Main {
             System.out.println("===============================");
             System.out.println("       TEAM GENERATOR");
             System.out.println("===============================");
-            System.out.println("Equipo: Byte Busters");
+            System.out.println("Equipo: CAAI");
             System.out.println("1. Ver miembros");
             System.out.println("2. Ver tecnologías");
             System.out.println("3. Ver información del proyecto");
+            System.out.println("4. Ver asignaturas");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
+    
+            opcion = leerOpcion(teclado);
+            switch (opcion) {
+                case 1:
+                    listarMiembros();
+                    break;
 
-            try {
-                opcion = teclado.nextInt();
-                teclado.nextLine();
-                switch (opcion) {
-                    case 1:
-                        listarMiembros();
-                        break;
+                case 2:
+                    verTecnologias();
+                    break;
 
-                    case 2:
-                        verTecnologias();
-                        break;
+                case 3:
+                    verInformacion();
+                    break;
 
-                    case 3:
-                        verInformacion();
-                        break;
+                case 4:
+                    verAsignaturas();
+                    break;
 
-                    case 5: verEstadisticas();
+                case 5:
+                    verEstadisticas();
+                    break;
+                
+                case 0:
+                    break;
 
-                    case 0:
-                        break;
-
-                    default:
-                        System.out.println("Opcion no valida. Elige entre 0 y 3.");
-                        break;
-                }
-
-            } catch (Exception e) {
-                System.out.println("Elige opcion valida");
-                teclado.nextLine();
+                default:
+                    System.out.println("Opcion no valida. Elige entre 0 y 3.");
+                    break;
             }
             System.out.println();
+            teclado.close();
         }
-        teclado.close();
     }
 
 
@@ -74,9 +74,11 @@ public class Main {
 
         System.out.println("Nombre: CAAI");
         System.out.println("Proyecto: Team Generator");
+        System.out.println("Version 2.0");
+        System.out.println("Curso: 2º DAM - Proyecto Intermodular");
         System.out.println("Objetivo: Crear una aplicacion Java");
-        System.out.println("Herramientas: Java, Maven y Git");
-        System.out.println("Repositorio: GitHub");
+        System.out.println("Herramientas: Java, Maven, Git y GitHub");
+        System.out.println("Integrantes: " + String.join(", ", miembros));
 
         System.out.println("--------------------------------");
         System.out.println("Desarrollado por el equipo CAAI");
@@ -115,4 +117,36 @@ public class Main {
             }
         }
 }
+
+    public static int leerOpcion(Scanner teclado) {
+        while (true) {
+            String entrada = teclado.nextLine();
+            try {
+                return Integer.parseInt(entrada.trim());
+            } catch (NumberFormatException e) {
+                System.out.println("Entrada no válida. Introduce un número: ");
+            }
+        }
+    }
+    
+    public static void verAsignaturas() {
+
+        System.out.println("-------------------------------------");
+        System.out.println("       ASIGNATURAS DE 2º DAM");
+        System.out.println("-------------------------------------");
+        String[] asignaturas = {
+            "Acceso a Datos",
+            "Desarrollo de Interfaces",
+            "Programación Multimedia y Dispositivos Móviles",
+            "Programación de Servicios y Procesos",
+            "Sistemas de Gestión Empresarial",
+            "Proyecto Intermodular"
+        };
+
+        for (int i = 0; i < asignaturas.length; i++) {
+            System.out.println(asignaturas[i]);
+        }
+
+    }    
+
 }
