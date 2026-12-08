@@ -104,7 +104,7 @@ public class Main {
         System.out.println("-------------------------------------");
         System.out.println("       ESTADISTICAS DEL EQUIPO");
         System.out.println("-------------------------------------");
-        if (miembros.length > 0) {
+        if (miembros.length <= 0) {
             System.out.println("No hay datos de miembros registrados");
             return;
         }
