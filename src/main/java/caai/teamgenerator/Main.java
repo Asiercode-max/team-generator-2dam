@@ -72,9 +72,11 @@ public class Main {
 
         System.out.println("Nombre: CAAI");
         System.out.println("Proyecto: Team Generator");
+        System.out.println("Version 2.0");
+        System.out.println("Curso: 2º DAM - Proyecto Intermodular");
         System.out.println("Objetivo: Crear una aplicacion Java");
-        System.out.println("Herramientas: Java, Maven y Git");
-        System.out.println("Repositorio: GitHub");
+        System.out.println("Herramientas: Java, Maven, Git y GitHub");
+        System.out.println("Integrantes: " + String.join(", ", miembros));
 
         System.out.println("--------------------------------");
         System.out.println("Desarrollado por el equipo CAAI");
