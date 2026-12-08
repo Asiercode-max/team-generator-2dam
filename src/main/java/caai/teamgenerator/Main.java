@@ -24,7 +24,7 @@ public class Main {
             System.out.println("4. Ver asignaturas");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
-    
+
             opcion = leerOpcion(teclado);
             switch (opcion) {
                 case 1:
@@ -46,7 +46,7 @@ public class Main {
                 case 5:
                     verEstadisticas();
                     break;
-                
+
                 case 0:
                     break;
 
@@ -54,9 +54,9 @@ public class Main {
                     System.out.println("Opcion no valida. Elige entre 0 y 3.");
                     break;
             }
-            System.out.println();
-            teclado.close();
         }
+        System.out.println();
+        teclado.close();
     }
 
 
